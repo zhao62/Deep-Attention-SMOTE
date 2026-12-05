@@ -34,7 +34,7 @@ Standard minority oversampling (SMOTE) generates synthetic samples by randomly i
 
 ---
 
-## 🧠 Methodology Overview (DA-SMOTE-ED)
+## ⚙️ Methodology Overview (DA-SMOTE-ED)
 
 To eliminate boundary noise while retaining rich majority information, we develop an attention-based hybrid re-sampling framework:
 
