@@ -105,6 +105,8 @@ If you find this method or paper helpful for your research, please consider citi
 
 For academic inquiries or full-text PDF requests for personal, non-commercial academic use, please feel free to contact the corresponding author: Minghang Zhao (`zhaomh@hit.edu.cn`). I am always happy to share a personal copy.
 
+* **Google Scholar:** [Minghang Zhao's Google Scholar](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
+
 ---
 
 **Topics:** `Deep Attention SMOTE` · `SMOTE` · `Data Augmentation` · `Class Imbalance` · `Inter-Class Overlap` · `Anomaly Detection` · `Gas Turbine` · `PHM`
