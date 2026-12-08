@@ -7,6 +7,7 @@
 [![Free PDF](https://img.shields.io/badge/PDF-Author's_Manuscript-brightgreen)](https://zhao62.github.io/Deep-Attention-SMOTE/Deep-Attention-SMOTE-Gas-Turbine-Liu-2023.pdf)
 [![Project Page](https://img.shields.io/badge/Website-Project_Page-informational)](https://zhao62.github.io/Deep-Attention-SMOTE/)
 [![Journal](https://img.shields.io/badge/Computers_in_Industry_(Elsevier)-2023-orange)](https://doi.org/10.1016/j.compind.2023.103972)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-Profile-4285F4)](https://scholar.google.com/citations?user=k82TzLwAAAAJ&hl=en)
 
 ---
 
